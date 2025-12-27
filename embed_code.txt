@@ -1,0 +1,13 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/d36d1dc70d7d0d7b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/d36d1dc70d7d0d7b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/F4Mp1M8y/Toonworld4all-Dragon-Ball-Super-Ep-78-BD-720p-x265-10bit-Multi-Audio-ESubs-thumbnail.jpg
+
+Subtitles:
+  - eng (Songs & Signs (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/acab87e7c7b15026_eng_0.ass
+  - eng (Closed Captions (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/9738b41dd0730bad_eng_1.ass
+  - eng (Crunchyroll (RH)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/231ba319ef95e770_eng_2.ass
